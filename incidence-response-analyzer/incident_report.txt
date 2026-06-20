@@ -1,0 +1,29 @@
+
+========================================
+        INCIDENT RESPONSE REPORT
+========================================
+
+Date & Time: 2026-06-20 12:20:48.984892
+
+Incident Name: malware attack
+Severity: high
+Affected System: HR server
+
+PHASE 1 - IDENTIFICATION
+[OK] Incident detected and verified
+
+PHASE 2 - CONTAINMENT
+[OK] Affected system isolated
+
+PHASE 3 - ERADICATION
+[OK] Threat removal initiated
+
+PHASE 4 - RECOVERY
+[OK] System restoration planned
+
+PHASE 5 - LESSONS LEARNED
+[OK] Documentation completed
+
+STATUS: CLOSED
+
+========================================

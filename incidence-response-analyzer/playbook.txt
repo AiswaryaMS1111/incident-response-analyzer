@@ -1,0 +1,26 @@
+CYBERSECURITY INCIDENT RESPONSE PLAYBOOK
+
+1. Identification
+- Detect suspicious activity
+- Verify the incident
+- Collect logs and evidence
+
+2. Containment
+- Isolate affected systems
+- Block malicious connections
+- Preserve forensic evidence
+
+3. Eradication
+- Remove malware
+- Patch vulnerabilities
+- Change compromised credentials
+
+4. Recovery
+- Restore affected systems
+- Monitor for recurrence
+- Validate system integrity
+
+5. Lessons Learned
+- Document findings
+- Update security policies
+- Improve future response procedures
